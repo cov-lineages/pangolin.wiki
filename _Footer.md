@@ -1,0 +1,1 @@
+![](https://github.com/cov-lineages/pangolin/blob/master/docs/logo.png)
